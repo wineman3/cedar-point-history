@@ -1,0 +1,9 @@
+{
+  "name": "Rocket League Stats",
+  "short_name": "RL Stats",
+  "description": "Look up Rocket League player stats from replay data",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e17",
+  "theme_color": "#1a6dff"
+}
